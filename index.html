@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: filter 0.5s ease;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 1.4em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .card-title:hover {
+            background-color: rgba(52, 152, 219, 0.1);
+        }
+
+        .card-description {
+            color: #555;
+            line-height: 1.6;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .card-description:hover {
+            background-color: rgba(46, 204, 113, 0.1);
+        }
+
+        /* Animation for images */
+        @keyframes glowEffect {
+            0% { 
+                filter: brightness(1) saturate(1); 
+                box-shadow: none; 
+            }
+            50% { 
+                filter: brightness(1.2) saturate(1.3); 
+                box-shadow: 0 0 20px rgba(52, 152, 219, 0.6); 
+            }
+            100% { 
+                filter: brightness(1) saturate(1); 
+                box-shadow: none; 
+            }
+        }
+
+        .glow-animation {
+            animation: glowEffect 2s infinite;
+        }
+
+        /* Color coding for different topics */
+        .green-flag {
+            color: #27ae60 !important;
+            border-left: 4px solid #27ae60;
+            padding-left: 10px;
+        }
+
+        .red-flag {
+            color: #e74c3c !important;
+            border-left: 4px solid #e74c3c;
+            padding-left: 10px;
+        }
+
+        .neutral {
+            color: #34495e !important;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Polygamy Relationships</h1>
+            <p class="subtitle">Understanding Different Relationship Structures</p>
+        </header>
+
+        <div class="content-grid">
+            <!-- Card 1: Polygamy Overview -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/polygamy1/400/200.jpg" alt="Polygamy Family" class="card-image glow-animation" data-text="Polygamy refers to the practice of having multiple spouses simultaneously. It has been practiced in various cultures throughout history and continues to be accepted in some societies today.">
+                <div class="card-content">
+                    <h2 class="card-title green-flag" data-text="Polygamy can provide companionship and support from multiple partners, creating a larger family network that shares responsibilities and resources.">Polygamy Overview</h2>
+                    <p class="card-description neutral" data-text="In many traditional societies, polygamy was seen as a way to ensure the continuation of family lines and provide economic stability through shared labor and resources among multiple wives and children.">Learn more about the cultural and historical context of polygamy practices across different societies.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Concubinage vs Adultery -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/concubinage/400/200.jpg" alt="Concubinage" class="card-image glow-animation" data-text="Concubinage historically referred to a recognized relationship between a man and a woman who were not legally married but had social status similar to marriage in certain cultures.">
+                <div class="card-content">
+                    <h2 class="card-title green-flag" data-text="Concubinage, when properly structured and consensual, can provide additional emotional and practical support within a family structure without necessarily undermining the primary marriage.">Concubinage vs Adultery</h2>
+                    <p class="card-description neutral" data-text="Adultery typically involves secret, often illicit relationships that violate existing marital agreements, causing harm and betrayal, whereas concubinage might have been socially sanctioned in some contexts.">Understand the legal and social distinctions between these relationship forms.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Monogamy Pitfalls -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/monogamy/400/200.jpg" alt="Monogamy Challenges" class="card-image glow-animation" data-text="Some individuals find monogamy restrictive, feeling unfulfilled by the expectation of lifelong commitment to a single partner, leading them to explore alternative relationship structures.">
+                <div class="card-content">
+                    <h2 class="card-title red-flag" data-text="Moving beyond monogamy requires careful consideration of personal values, communication skills, and potential societal pressures that may lead to misunderstandings or conflicts.">Ex-Monogamy Considerations</h2>
+                    <p class="card-description neutral" data-text="Transitioning from monogamous relationships can be challenging due to ingrained social norms and personal expectations, requiring significant self-reflection and open communication with partners.">Explore why some people choose to move beyond traditional monogamous relationships.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Bigamy Issues -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/bigamy/400/200.jpg" alt="Bigamy Consequences" class="card-image glow-animation" data-text="Bigamy involves marrying someone while still legally married to another person, which is illegal in most jurisdictions and can result in serious legal consequences including imprisonment.">
+                <div class="card-content">
+                    <h2 class="card-title red-flag" data-text="Engaging in bigamy is generally considered unethical and illegal in modern societies, as it deceives partners and violates trust and legal commitments.">Avoiding Bigamy</h2>
+                    <p class="card-description neutral" data-text="Unlike consensual polygamy where all parties are aware and agree to the arrangement, bigamy involves deception and lack of informed consent, making it fundamentally different from ethical non-monogamous relationships.">Learn about the legal and ethical problems associated with bigamy versus consensual polygamy.</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Healthy Polygamy -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/healthy-poly/400/200.jpg" alt="Healthy Polygamous Family" class="card-image glow-animation" data-text="Successful polygamous relationships require exceptional communication, mutual respect, and clear boundaries to ensure all partners feel valued and heard within the relationship structure.">
+                <div class="card-content">
+                    <h2 class="card-title green-flag" data-text="When built on trust, communication, and mutual consent, polygamous relationships can provide enhanced emotional support, shared responsibilities, and diverse perspectives within the family unit.">Green Flags in Polygamy</h2>
+                    <p class="card-description neutral" data-text="Positive indicators include transparent communication, equal decision-making processes, emotional availability from all partners, and genuine care for each individual's well-being and autonomy.">Identify characteristics of healthy and successful polygamous relationships.</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Warning Signs -->
+            <div class="card">
+                <img src="https://picsum.photos/seed/warning-signs/400/200.jpg" alt="Relationship Red Flags" class="card-image glow-animation" data-text="Unhealthy polygamous dynamics often involve power imbalances, lack of consent from all parties, emotional manipulation, and unequal distribution of time and resources among partners.">
+                <div class="card-content">
+                    <h2 class="card-title red-flag" data-text="Warning signs include one partner dominating decisions, lack of transparency about relationships, emotional neglect of certain partners, and pressure to conform to unrealistic expectations.">Red Flags to Watch For</h2>
+                    <p class="card-description neutral" data-text="Recognizing problematic patterns early can prevent deeper harm, allowing individuals to either address issues constructively or exit unhealthy situations before they escalate.">Be aware of these warning signs in any relationship structure.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Click on any text or image to hear AI voices discussing these topics</p>
+        </footer>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 1;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Add slight variation to make it sound more natural
+            utterance.voice = synth.getVoices().find(voice => 
+                voice.name.includes('Google') || voice.name.includes('Microsoft')
+            ) || null;
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to all clickable elements
+        document.addEventListener('DOMContentLoaded', () => {
+            const clickableElements = document.querySelectorAll('.card-title, .card-description, .card-image');
+            
+            clickableElements.forEach(element => {
+                element.addEventListener('click', (event) => {
+                    const textToSpeak = event.target.getAttribute('data-text');
+                    
+                    if (textToSpeak) {
+                        speakText(textToSpeak);
+                        
+                        // Visual feedback
+                        element.style.backgroundColor = '#3498db';
+                        setTimeout(() => {
+                            element.style.backgroundColor = '';
+                        }, 500);
+                    }
+                });
+            });
+
+            // Add hover effects for better UX
+            clickableElements.forEach(element => {
+                element.addEventListener('mouseenter', () => {
+                    element.style.transform = 'scale(1.02)';
+                    element.style.transition = 'transform 0.2s ease';
+                });
+                
+                element.addEventListener('mouseleave', () => {
+                    element.style.transform = 'scale(1)';
+                });
+            });
+        });
+
+        // Handle voice selection based on content type
+        function getVoiceForContent(type) {
+            // This could be expanded to select different voices based on content
+            return null;
+        }
+    </script>
+</body>
+</html>
